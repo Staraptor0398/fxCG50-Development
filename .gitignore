@@ -1,4 +1,3 @@
-cat > .gitignore <<'EOF'
 # Build directories
 build-*/
 
@@ -17,7 +16,7 @@ CMakeFiles/
 cmake_install.cmake
 
 # Local third-party libraries
-vendor/libprof/
+**/vendor/libprof/
 
 # Editor settings
 .vscode/
@@ -28,6 +27,3 @@ vendor/libprof/
 # OS generated files
 Thumbs.db
 .DS_Store
-EOF
-
-/PerformanceProbe/vendor/libprof/
