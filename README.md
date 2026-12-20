@@ -35,9 +35,15 @@ CASIO fx-CG50向けネイティブアプリケーションの
 
 PerformanceProbeはlibprof 2.4.0を使用する。
 
-libprofをfx-CG50向けにビルドし、生成された
-libprof.hおよびlibprof-cg.aを
-PerformanceProbe/vendor/libprof/に配置する。
+fxSDK開発環境とlibprofのローカルGitリポジトリを
+用意した状態で、リポジトリルートから以下を実行する。
+
+    ./Scripts/PrepareLibProf.sh
+
+固定リビジョンからlibprofをビルドし、
+必要なファイルをPerformanceProbe/vendor/libprof/に配置する。
+
+詳細な開発環境情報はDocuments/BuildEnvironment.mdを参照。
 
 ## Verification
 
