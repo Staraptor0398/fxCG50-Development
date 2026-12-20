@@ -1,0 +1,33 @@
+cat > .gitignore <<'EOF'
+# Build directories
+build-*/
+
+# Compiled binaries
+*.g1a
+*.g3a
+*.bin
+*.elf
+*.o
+*.obj
+*.a
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Local third-party libraries
+vendor/libprof/
+
+# Editor settings
+.vscode/
+*.swp
+*.bak
+*~
+
+# OS generated files
+Thumbs.db
+.DS_Store
+EOF
+
+/PerformanceProbe/vendor/libprof/
