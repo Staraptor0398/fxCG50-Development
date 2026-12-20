@@ -1,0 +1,19 @@
+CORE-01 All pass: PASS
+CORE-02 Fail: PASS
+CORE-03 Error: PASS
+CORE-04 Skip: PASS
+CORE-05 All skip: PASS
+CORE-06 Error priority: PASS
+CORE-07 Empty suite: PASS
+CORE-08 Duplicate ID: PASS
+CORE-09 Missing function: PASS
+CORE-10 Insufficient capacity: PASS
+CORE-11 Order: PASS
+CORE-12 Continue after fail: PASS
+CORE-13 Rerun: PASS
+CORE-14 Reject before execute: PASS
+CORE-15 Null suite: PASS
+CORE-16 Null buffer: PASS
+CORE-17 Invalid identity: PASS
+CORE-18 Invalid status: PASS
+RESULT: 18 / 18 PASS
